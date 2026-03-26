@@ -1,0 +1,13 @@
+# Terraform
+*.tfstate
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+*.tfstate.lock.info
+
+# Lambda
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
